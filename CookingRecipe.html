@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cooking Recipe Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            background: #ffffff;
+            margin: auto;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+
+        .recipe {
+            display: flex;
+            gap: 20px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 8px;
+        }
+
+        h2 {
+            color: #444;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            .recipe {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            img {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Vegetable Fried Rice</h1>
+
+        <div class="recipe">
+            <img src="https://via.placeholder.com/250" alt="Vegetable Fried Rice">
+
+            <div>
+                <h2>Ingredients</h2>
+                <ul>
+                    <li>Cooked rice</li>
+                    <li>Mixed vegetables</li>
+                    <li>Oil</li>
+                    <li>Soy sauce</li>
+                    <li>Salt</li>
+                </ul>
+
+                <h2>Preparation Steps</h2>
+                <ol>
+                    <li>Heat oil in a pan.</li>
+                    <li>Add vegetables and fry.</li>
+                    <li>Add cooked rice.</li>
+                    <li>Add soy sauce and salt.</li>
+                    <li>Mix well and serve hot.</li>
+                </ol>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
